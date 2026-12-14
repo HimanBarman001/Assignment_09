@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f7efe5"/>
+      <stop offset="55%" stop-color="#ebd9c3"/>
+      <stop offset="100%" stop-color="#d8b998"/>
+    </linearGradient>
+    <linearGradient id="terracotta" x1="200" y1="180" x2="900" y2="640" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#c2410c"/>
+      <stop offset="100%" stop-color="#7c2d12"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#sky)"/>
+  <circle cx="910" cy="175" r="88" fill="#fef3c7" opacity="0.85"/>
+  <path d="M0 520 Q 320 420 640 495 T 1200 470 L 1200 675 L 0 675 Z" fill="#e7d3bc"/>
+  <rect x="210" y="210" width="380" height="390" rx="18" fill="#faf8f5" stroke="#d4cbc0" stroke-width="3"/>
+  <path d="M275 600 V 355 C 275 292 325 250 398 250 C 471 250 521 292 521 355 V 600 Z" fill="url(#terracotta)"/>
+  <path d="M320 600 V 385 C 320 342 355 312 398 312 C 441 312 476 342 476 385 V 600 Z" fill="#f7efe5"/>
+  <rect x="650" y="280" width="310" height="320" rx="14" fill="#27272a"/>
+  <rect x="690" y="325" width="95" height="125" rx="8" fill="#f7efe5" opacity="0.9"/>
+  <rect x="820" y="325" width="95" height="125" rx="8" fill="#fed7aa" opacity="0.85"/>
+  <path d="M0 598 H 1200" stroke="#a89987" stroke-width="3"/>
+</svg>

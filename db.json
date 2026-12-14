@@ -1,0 +1,77 @@
+{
+  "blogs": [
+    {
+      "id": 1,
+      "title": "Designing Calm Digital Spaces for Deep Reading",
+      "author": "Aarav Mehta",
+      "category": "Design",
+      "content": "Great editorial products get out of the reader's way. When every button shouts for attention, thoughtful prose becomes difficult to absorb. Designing calm software starts with generous whitespace, measured line lengths, and warm contrast that feels closer to printed paper than a harsh fluorescent screen.\n\nTypography does most of the quiet work. Pairing an expressive serif headline with a crisp sans-serif body creates clear hierarchy without relying on heavy borders or noisy drop shadows. Readers immediately recognize where a story starts, how long it takes to finish, and where supporting media belongs.\n\nVisuals should deepen the narrative rather than interrupt it. High-resolution illustrations and short ambient video clips work best when framed with captions and breathing room, turning a simple web page into an inviting reading room.",
+      "images": [
+        {
+          "url": "/media/calm-architecture.svg",
+          "caption": "Warm editorial geometry inspired by sunlit courtyard arches"
+        },
+        {
+          "url": "/media/studio-desk.svg",
+          "caption": "Focused publishing workspace balancing prose and media"
+        }
+      ],
+      "videos": [
+        {
+          "url": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+          "caption": "Ambient botanical clip demonstrating native HTML5 video playback"
+        }
+      ],
+      "createdAt": "2026-12-10T09:15:00.000Z",
+      "updatedAt": "2026-12-10T09:15:00.000Z"
+    },
+    {
+      "id": 2,
+      "title": "Structuring Reliable CRUD Workflows in React",
+      "author": "Elena Rostova",
+      "category": "Engineering",
+      "content": "Building a clean Create, Read, Update, and Delete workflow in React is less about clever tricks and more about predictable state transitions. Every network request has four meaningful outcomes: loading, success with records, success with zero records, and failure.\n\nTreating each of those states as a first-class UI screen prevents jarring layout jumps. A skeleton loader reassures users during slow fetches, while actionable retry prompts turn API downtime into a recoverable hiccup instead of a dead end.\n\nKeeping validation close to both the form and the service layer also pays off. By enforcing the 1,000-word limit with live feedback in the editor and re-checking payloads before calling JSON Server, data stays consistent regardless of how an update is triggered.",
+      "images": [
+        {
+          "url": "/media/react-craft.svg",
+          "caption": "Component-driven architecture for resilient client-side state"
+        }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=M7lc1UVf-VE",
+          "caption": "Embedded YouTube player demonstration inside a blog article"
+        }
+      ],
+      "createdAt": "2026-12-11T14:30:00.000Z",
+      "updatedAt": "2026-12-11T14:30:00.000Z"
+    },
+    {
+      "id": 3,
+      "title": "Sunset Railways Along the Western Coast",
+      "author": "Kabir Sen",
+      "category": "Travel",
+      "content": "Coastal train routes move at a pace that encourages noticing small details: salt mist drifting across open platforms, terraced hills catching late-afternoon amber light, and quiet fishing harbors tucked beneath granite cliffs.\n\nTraveling light with only a notebook and camera changes how you document a journey. Instead of trying to capture hundreds of identical frames, you wait for the single moment when dusk settles over the water and the headland lanterns flicker on.\n\nWhen turning field notes into a short travel essay, keeping the prose under a thousand words forces clarity. Every paragraph has to earn its place beside the photographs.",
+      "images": [
+        {
+          "url": "/media/coastal-rail.svg",
+          "caption": "Evening express tracing the ridge above the harbor"
+        }
+      ],
+      "videos": [],
+      "createdAt": "2026-12-12T17:45:00.000Z",
+      "updatedAt": "2026-12-12T17:45:00.000Z"
+    },
+    {
+      "id": 4,
+      "title": "Why Concise Essays Outlast Endless Threads",
+      "author": "Nadia Patel",
+      "category": "Culture",
+      "content": "A thousand words is an underrated sweet spot for online writing. It is long enough to develop an argument with concrete examples, yet brief enough to read over a morning cup of coffee without skimming.\n\nConstraining length nudges writers to edit ruthlessly. Redundant introductions vanish, jargon gets translated into plain language, and conclusions land with sharper focus. Readers feel respected when an author takes the time to say more with less.",
+      "images": [],
+      "videos": [],
+      "createdAt": "2026-12-13T08:00:00.000Z",
+      "updatedAt": "2026-12-13T08:00:00.000Z"
+    }
+  ]
+}

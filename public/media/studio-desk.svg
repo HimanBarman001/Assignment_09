@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <rect width="1200" height="675" fill="#f3efe8"/>
+  <rect x="140" y="115" width="920" height="445" rx="24" fill="#ffffff" stroke="#e7e1d8" stroke-width="3"/>
+  <rect x="200" y="175" width="500" height="310" rx="14" fill="#18181b"/>
+  <rect x="235" y="215" width="280" height="18" rx="9" fill="#ea580c"/>
+  <rect x="235" y="255" width="420" height="12" rx="6" fill="#e4e4e7"/>
+  <rect x="235" y="281" width="390" height="12" rx="6" fill="#a1a1aa"/>
+  <rect x="235" y="307" width="340" height="12" rx="6" fill="#a1a1aa"/>
+  <rect x="235" y="355" width="180" height="90" rx="10" fill="#27272a" stroke="#52525b"/>
+  <rect x="435" y="355" width="180" height="90" rx="10" fill="#27272a" stroke="#52525b"/>
+  <rect x="755" y="175" width="245" height="190" rx="14" fill="#fff7ed" stroke="#fed7aa" stroke-width="2"/>
+  <circle cx="877" cy="252" r="42" fill="#c2410c" opacity="0.9"/>
+  <path d="M865 235 L900 252 L865 269 Z" fill="#ffffff"/>
+  <rect x="755" y="390" width="245" height="95" rx="14" fill="#f4f1ec" stroke="#d4cbc0"/>
+  <circle cx="805" cy="437" r="24" fill="#18181b"/>
+  <rect x="845" y="423" width="120" height="11" rx="5" fill="#52525b"/>
+  <rect x="845" y="443" width="85" height="10" rx="5" fill="#a1a1aa"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="oceanSky" x1="0" y1="0" x2="0" y2="675" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="52%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#fb923c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#oceanSky)"/>
+  <circle cx="880" cy="285" r="76" fill="#fde68a" opacity="0.92"/>
+  <path d="M0 440 L 240 300 L 470 400 L 760 250 L 1030 375 L 1200 320 L 1200 675 L 0 675 Z" fill="#334155"/>
+  <path d="M0 485 Q 300 440 600 490 T 1200 475 L 1200 675 L 0 675 Z" fill="#0f172a"/>
+  <path d="M120 555 C 380 510, 740 590, 1090 520" stroke="#fbbf24" stroke-width="4" stroke-dasharray="14 10" opacity="0.75"/>
+  <rect x="190" y="505" width="160" height="36" rx="10" fill="#f8fafc"/>
+  <rect x="210" y="514" width="36" height="16" rx="4" fill="#38bdf8"/>
+  <rect x="256" y="514" width="36" height="16" rx="4" fill="#38bdf8"/>
+  <rect x="302" y="514" width="32" height="16" rx="4" fill="#38bdf8"/>
+</svg>
